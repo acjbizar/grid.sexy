@@ -1,3 +1,4 @@
 Contact: https://deidee.com/contact
 Preferred-Languages: nl, en
 Canonical: https://grid.sexy/.well-known/security.txt
+Expires: 2027-12-01T00:00:00Z
